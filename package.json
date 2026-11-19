@@ -1,0 +1,16 @@
+{
+  "name": "cvcs",
+  "version": "2.0.0",
+  "description": "Community Volunteer Connect System - website + installable app (PWA)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=22.5.0" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

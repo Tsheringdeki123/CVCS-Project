@@ -1,0 +1,10 @@
+{
+  "name": "Community Volunteer Connect",
+  "short_name": "CVCS",
+  "description": "Find volunteer opportunities and connect with organizers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f5f3",
+  "theme_color": "#0f5c4d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
