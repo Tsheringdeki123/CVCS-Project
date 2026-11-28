@@ -1,21 +1,15 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Community Volunteer Connect</title>
-<meta name="theme-color" content="#0f5c4d">
-<meta name="description" content="Find volunteer opportunities and connect with community organizers.">
-<link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon.svg">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Community Volunteer Connect</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main id="app" aria-live="polite"></main>
-<div id="toast" role="status"></div>
-<script src="app.js"></script>
-<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'));</script>
+  <div id="app"></div>
+  <div id="toast"></div>
+  <script src="face-api.min.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
